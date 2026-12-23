@@ -193,3 +193,8 @@ Runs the Vitest suite (`tests/**/*.test.ts`). The health test verifies `/health`
 ## License
 
 MIT
+---
+
+## Keywords
+
+express, typescript, nodejs, api, rest, prisma, zod, jwt, authentication, middleware, validation, starter-template, backend, web-api
